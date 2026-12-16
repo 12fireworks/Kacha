@@ -1,15 +1,16 @@
 <p align="center"><img src="docs/cover.png" width="100%" alt="Kacha 复古拍立得 · 和 AI 搭子合影"></p>
 
 <p align="center"><strong>天天和你聊天的 AI，站在你身边会摆什么姿势？</strong></p>
-<p align="center">选一张自己的照片，邀请 ChatGPT、Claude、豆包或另外九位搭子入镜。按下快门，让相纸慢慢显影。</p>
+<p align="center">选一张自己的照片，邀请 ChatGPT、Claude、Gemini或另外九位搭子入镜。按下快门，让相纸慢慢显影。</p>
 
 <p align="center"><a href="https://github.com/12fireworks/Kacha/archive/refs/heads/main.zip"><strong>下载 Kacha ZIP</strong></a>　·　<a href="#english">English</a>　·　<a href="LICENSE">MIT</a></p>
 
-<img src="docs/film.png" width="100%" alt="同一位短发模特，分别和 DeepSeek、ChatGPT、豆包拍出的三张彩色合影">
+<img src="docs/film.png" width="100%" alt="同一位短发模特，分别和 ChatGPT、Claude、Gemini拍出的三张彩色合影">
 
-| DeepSeek | ChatGPT | 豆包 |
+| ChatGPT | Claude | Gemini |
 | :---: | :---: | :---: |
-| W-400 · 香芋紫 | S-600 · 经典白 | M-8 · 樱花信 |
+| M-11 · 薄荷冷调 | GO · 暖阳柔光 | L-I · 浓彩暗角 |
+| 薄荷格 · 1:1 | 向日葵 · 3:4 | 星夜 · 4:3 |
 
 ## 拍一张，再拍一张
 
