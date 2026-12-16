@@ -408,7 +408,7 @@ const scenery=Array.from({length:4},(_,i)=>{
       preview($('#stocks').children[id],id,Number(r))
     }
   }
-  sheet.src='scenery'+i+'.webp'
+  sheet.src='assets/scenery'+i+'.webp'
   return sheet
 })
 stocks.forEach(([name,r],i)=>{
@@ -437,14 +437,14 @@ const partners=$('#partners')
     icon.textContent='⚄'
   }else if(i>=2){
     if(i<6){
-      icon.style.backgroundImage='url(portraits.webp)'
+      icon.style.backgroundImage='url(assets/portraits.webp)'
       icon.style.backgroundPosition=((i-2)%2*100)+'% '+Math.floor((i-2)/2)*100+'%'
       icon.style.backgroundSize='200% 200%'
     }else{
-      icon.style.backgroundImage='url(partners.webp)'
+      icon.style.backgroundImage='url(assets/partners.webp)'
       icon.style.backgroundSize='400% 200%'
       icon.style.backgroundPosition=((i-6)%4*100/3)+'% '+Math.floor((i-6)/4)*100+'%'
-      if(name==='豆包')icon.style.background='url(豆包试稿-v2.png) center top / 158% auto no-repeat'
+      if(name==='豆包')icon.style.background='url(assets/doubao.png) center top / 158% auto no-repeat'
     }
   }
   b.title=name

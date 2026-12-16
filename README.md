@@ -1,40 +1,60 @@
-<p align="center"><img src="docs/cover.png" width="100%" alt="Kacha 复古拍立得，海边黑白样片与十二位 AI 搭子的全家福"></p>
+<p align="center"><img src="docs/cover.png" width="100%" alt="Kacha 复古拍立得 · 和 AI 搭子合影"></p>
 
-<p align="center"><strong>一张照片，按两次快门，看看光落在了哪里。</strong></p>
-<p align="center"><a href="https://github.com/12fireworks/Kacha/archive/refs/heads/main.zip"><strong>下载 Kacha 源码 ZIP</strong></a>　·　<a href="#english">English</a>　·　<a href="LICENSE">MIT</a></p>
+<p align="center"><strong>天天和你聊天的 AI，站在你身边会摆什么姿势？</strong></p>
+<p align="center">选一张自己的照片，邀请 ChatGPT、Claude、豆包或另外九位搭子入镜。按下快门，让相纸慢慢显影。</p>
 
-解压整个文件夹，双击 **index.html** 就能开始。无需安装依赖、注册账号或提供 API 密钥。照片在浏览器里处理，可以离线使用。
+<p align="center"><a href="https://github.com/12fireworks/Kacha/archive/refs/heads/main.zip"><strong>下载 Kacha ZIP</strong></a>　·　<a href="#english">English</a>　·　<a href="LICENSE">MIT</a></p>
 
-## 同一片海，三种拍法
+<img src="docs/film.png" width="100%" alt="同一位短发模特，分别和 DeepSeek、ChatGPT、豆包拍出的三张彩色合影">
 
-<img src="docs/film.png" width="100%" alt="同一张海边风景从左到右分别使用银盐黑白、复古暖调和明亮自然">
+| DeepSeek | ChatGPT | 豆包 |
+| :---: | :---: | :---: |
+| W-400 · 香芋紫 | S-600 · 经典白 | M-8 · 樱花信 |
 
-从左到右，试试这三组搭配。
-
-| 相机 | 相纸 | 看哪里 |
-| --- | --- | --- |
-| N-90 · 银盐黑白 | 电影卷 | 白帆和深色海面的反差 |
-| S-600 · 复古暖调 | 经典白 | 山坡上暖黄的房子 |
-| M-8 · 明亮自然 | 樱花信 | 前景的花和远处的蓝色海面 |
-
-换一台相机，色调随之改变。保留同一套设置再拍，曝光、颗粒和漏光也会有变化。
-
-## 拍第一张
-
-1. 从 15 款相机中选一个色调，搭配 48 款相纸和 9 种画幅。长按缩略图可以放大查看。
-2. 选择照片，按红色快门。照片会按画幅居中裁切，建议把主体放在中间。
-3. 显影后可以保存 JPEG。再按快门保留当前设置重拍，选「重新选择」返回调整。
+## 拍一张，再拍一张
 
 <p align="center">
-  <img src="docs/camera.png" width="38%" alt="拍摄前选择相机、相纸和合影角色">
-  <img src="docs/print.png" width="38%" alt="出片后可以重新选择、再拍一张或保存照片">
+  <img src="docs/demo.gif" width="42%" alt="实际操作演示：选择相机和 Claude，按下快门，相纸滑出并显影">
+  <img src="docs/print.png" width="42%" alt="显影完成，Claude 和模特一起入镜">
 </p>
 
-## 试试角色盲盒
+1. **打开相机**　下载并解压整个 ZIP，在现代桌面浏览器打开 `index.html`。无需安装依赖、注册或填写 API 密钥。
+2. **挑选搭子**　左右滑动选择相机、相纸和角色，长按缩略图查看大图。相纸自带默认画幅，也可以从 9 种比例里另选。
+3. **按下红色快门**　选一张人物居中的照片。显影后按「保存照片」导出 JPEG，或再按快门试试新姿势。曝光、颗粒和漏光也会跟着变化。
 
-12 位 AI 主题角色各有 12 种动作。选择盲盒时，每次有 10% 的机会抽到隐藏款全家福，三种构图等概率出现。选「不合影」可以只保留胶片效果。
+照片只在本机处理。Kacha 把预绘的角色和你的照片放在一起，再对整张画面应用胶片效果。断网也能拍，照片不会发给任何大模型。
 
-角色来自预绘素材。选中的照片、角色和胶片效果在浏览器内合成，照片不会发送到服务器或大模型。
+## 翻翻收藏册
+
+<details>
+<summary><strong>01　相机柜 · 15 款机型与各自的色调</strong></summary>
+
+![相机外观、型号与色调](docs/cameras.png)
+
+</details>
+
+<details>
+<summary><strong>02　相纸册 · 48 款边框与相纸样张</strong></summary>
+
+![相纸目录，点开图片可放大查看](docs/papers.png)
+
+</details>
+
+<details open>
+<summary><strong>03　合影搭子 · 12 位角色，每位 12 种动作</strong></summary>
+
+![ChatGPT、Claude、Gemini、DeepSeek、Grok、豆包、Kimi、千问、元宝、文心一言、GLM 和 MiniMax](docs/friends.png)
+
+</details>
+
+<details>
+<summary><strong>04　隐藏款 · 点开看三张全家福</strong></summary>
+
+选「盲盒」时，每次按快门都有 **10%** 的机会抽到全家福。集体合照、左右探头、四角围拍三种构图等概率出现。想给大家留位置，拍摄时把脸放在画面中间。
+
+![同一位模特与十二位搭子的三种全家福构图](docs/family.png)
+
+</details>
 
 ## 开发
 
@@ -47,11 +67,16 @@
 | `poses.js` | 内嵌的角色动作和全家福图集，支持离线打开 |
 | `sounds.js` | 通过 Web Audio 合成快门和走纸声 |
 
+| `assets/` | 品牌标志、相机、角色头像和相纸预览图 |
+| `docs/` | 本页使用的演示与图鉴 |
+
 ## English
 
-Kacha is an offline instant camera for your browser. Combine 15 camera profiles, 48 film frames and 9 aspect ratios. Choose an illustrated companion or try the mystery box for a 10% chance of a group photo.
+**Take an instant photo with the AI companion you chat with every day.** Pick one of 12 illustrated characters, or try the mystery box for a 10% chance of a group shot. Each character has 12 poses. Mix 15 camera profiles, 48 film frames and 9 aspect ratios.
 
-[Download the ZIP](https://github.com/12fireworks/Kacha/archive/refs/heads/main.zip), extract it and open **index.html** in a modern desktop browser. Pick a photo, press the red shutter and let the print develop. Press again for a different exposure or save a JPEG. Photos stay on your device. No build step, cloud AI service or API key is required.
+[Download Kacha](https://github.com/12fireworks/Kacha/archive/refs/heads/main.zip), extract the folder and open `index.html` in a modern desktop browser. Choose a portrait, press the red shutter and watch the print develop. Press again for a different pose or save a JPEG.
+
+The characters are pre-drawn. All compositing happens in your browser, even offline. No account, API key or photo upload to a server is required.
 
 ## License
 

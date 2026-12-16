@@ -2,7 +2,7 @@
 :root{font:16px Arial,"Microsoft YaHei",sans-serif;color:#35281f;--orange:#ed5509}
 body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(#efe4d5,#cabbac)}
 #body{width:min(100%,51svh,510px);min-width:min(100%,324px);height:clamp(600px,100svh,1000px);position:relative;display:grid;grid-template-rows:19% 81%;background:linear-gradient(120deg,#fff1de,#f2dfc5 40%,#f8e9d3 80%,#ebd1af);border-radius:clamp(22px,4svh,46px);box-shadow:inset 0 3px 4px #fff, inset 0 -6px 9px #88592d77,inset 3px 0 7px #fff9,0 7px 18px #45260748;overflow:hidden;padding:0 min(3vw,1.5svh,15px) min(2.6svh,24px)}
-#body:after,.row:before,#actions:before{content:"";position:absolute;inset:0;pointer-events:none;background:url(grain.webp);opacity:.057;z-index:3;border-radius:inherit}
+#body:after,.row:before,#actions:before{content:"";position:absolute;inset:0;pointer-events:none;background:url(assets/grain.webp);opacity:.057;z-index:3;border-radius:inherit}
 #body:after{opacity:.066}
 button,select{cursor:pointer;color:inherit;border:0;background:none;padding:0;font:inherit;touch-action:manipulation}
 button,header,#actions,#stage,nav,#partners,#stocks,.controls{display:flex;align-items:center;justify-content:center}
@@ -26,7 +26,7 @@ nav::-webkit-scrollbar,#partners::-webkit-scrollbar{display:none}
 #choices button{touch-action:pan-x;user-select:none;-webkit-touch-callout:none}
 nav button,#partners button{flex:0 0 19.2%;flex-direction:column;gap:5px;font:600 clamp(10px,2.8vw,12px) Arial,"Microsoft YaHei",sans-serif;white-space:nowrap;scroll-snap-align:start}
 nav button .camera{width:88%}
-.camera.extra:before{background-image:url(cameras.webp);background-size:300% 400%;background-position:var(--cell)}
+.camera.extra:before{background-image:url(assets/cameras.webp);background-size:300% 400%;background-position:var(--cell)}
 nav button .camera.extra{transform:scale(1.03)}
 #machine .extra{transform:scale(.92)}
 #seriesKey{margin-right:auto}
@@ -62,7 +62,7 @@ button:focus-visible{outline:2px solid #b44610;outline-offset:2px}
 nav button,#partners button{min-width:0;aspect-ratio:.70;position:relative;border-radius:17%;border:2px solid transparent}
 nav button[aria-pressed=true],#partners button[aria-pressed=true]{border-color:var(--orange);box-shadow:0 0 0 1px #fffff3,0 3px 5px #bf530a29;background:#fff6e74d}
 .camera{width:100%;aspect-ratio:1;position:relative;filter:drop-shadow(0 4px 2px #5532105c);transition:transform .25s}
-.camera:before{content:"";position:absolute;inset:0;background:url(bodies.webp) 0 0/300% 200%}
+.camera:before{content:"";position:absolute;inset:0;background:url(assets/bodies.webp) 0 0/300% 200%}
 .ivory:before{clip-path:polygon(14% 69%,20% 18%,23% 12%,28% 9%,34% 8%,74% 8%,80% 10%,84% 15%,91% 74%,90% 84%,86% 90%,81% 92%,21% 92%,16% 89%,14% 83%)}
 .pink:before{background-position:50% 0;clip-path:polygon(9% 55%,12% 32%,17% 20%,24% 12%,32% 9%,66% 9%,75% 12%,83% 21%,87% 40%,86% 73%,83% 82%,78% 89%,72% 91%,22% 91%,16% 87%,11% 77%)}
 .black:before{background-position:100% 0;clip-path:polygon(6% 24%,14% 23%,15% 20%,27% 20%,28% 18%,38% 18%,39% 22%,71% 22%,72% 20%,83% 20%,83% 22%,88% 23%,88% 85%,84% 90%,10% 90%,6% 84%)}
