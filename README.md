@@ -1,11 +1,11 @@
-<p align="center"><img src="docs/cover.png" width="100%" alt="Kacha 复古拍立得 · 和 AI 搭子合影"></p>
+<p align="center"><img src="docs/kacha-portrait.png" width="100%" alt="Kacha 复古拍立得 · 和 AI 搭子合影"></p>
 
 <p align="center"><strong>天天和你聊天的 AI，站在你身边会摆什么姿势？</strong></p>
-<p align="center">选一张自己的照片，邀请 ChatGPT、Claude、Gemini或另外九位搭子入镜。按下快门，让相纸慢慢显影。</p>
+<p align="center">选一张自己的照片，邀请 ChatGPT、Claude、Gemini 或另外九位搭子入镜。按下快门，让相纸慢慢显影。</p>
 
 <p align="center"><a href="https://github.com/12fireworks/Kacha/archive/refs/heads/main.zip"><strong>下载 Kacha ZIP</strong></a>　·　<a href="#english">English</a>　·　<a href="LICENSE">MIT</a></p>
 
-<img src="docs/film.png" width="100%" alt="同一位短发模特，分别和 ChatGPT、Claude、Gemini拍出的三张彩色合影">
+<img src="docs/chatgpt-claude-gemini.png" width="100%" alt="同一位短发模特，分别和 ChatGPT、Claude、Gemini拍出的三张彩色合影">
 
 | ChatGPT | Claude | Gemini |
 | :---: | :---: | :---: |
