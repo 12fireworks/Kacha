@@ -1,23 +1,34 @@
-<p align="center"><img src="kacha.webp" width="295" alt="Kacha"></p>
+<p align="center"><img src="docs/cover.png" width="100%" alt="Kacha 复古拍立得，海边黑白样片与十二位 AI 搭子的全家福"></p>
 
-<h1 align="center">Kacha · 复古拍立得</h1>
+<p align="center"><strong>一张照片，按两次快门，看看光落在了哪里。</strong></p>
+<p align="center"><a href="https://github.com/12fireworks/Kacha/archive/refs/heads/main.zip"><strong>下载 Kacha 源码 ZIP</strong></a>　·　<a href="#english">English</a>　·　<a href="LICENSE">MIT</a></p>
 
-<p align="center">选一张照片，按下快门，等它慢慢显影。再拍一次，漏光和一起入镜的角色都可能变。</p>
+解压整个文件夹，双击 **index.html** 就能开始。无需安装依赖、注册账号或提供 API 密钥。照片在浏览器里处理，可以离线使用。
 
-<p align="center"><a href="https://github.com/12fireworks/Kacha/archive/refs/heads/main.zip">下载源码 ZIP</a> · <a href="#english">English</a> · <a href="LICENSE">MIT</a></p>
+## 同一片海，三种拍法
 
-<p align="center">
-  <img src="docs/camera.png" width="42%" alt="选相机、相纸和合影角色">
-  <img src="docs/print.png" width="42%" alt="海边风景与豆包的拍立得合影">
-</p>
+<img src="docs/film.png" width="100%" alt="同一张海边风景从左到右分别使用银盐黑白、复古暖调和明亮自然">
+
+从左到右，试试这三组搭配。
+
+| 相机 | 相纸 | 看哪里 |
+| --- | --- | --- |
+| N-90 · 银盐黑白 | 电影卷 | 白帆和深色海面的反差 |
+| S-600 · 复古暖调 | 经典白 | 山坡上暖黄的房子 |
+| M-8 · 明亮自然 | 樱花信 | 前景的花和远处的蓝色海面 |
+
+换一台相机，色调随之改变。保留同一套设置再拍，曝光、颗粒和漏光也会有变化。
 
 ## 拍第一张
-
-下载并解压整个项目，在现代桌面浏览器打开 **index.html**。无需安装依赖、注册账号或提供 API 密钥。
 
 1. 从 15 款相机中选一个色调，搭配 48 款相纸和 9 种画幅。长按缩略图可以放大查看。
 2. 选择照片，按红色快门。照片会按画幅居中裁切，建议把主体放在中间。
 3. 显影后可以保存 JPEG。再按快门保留当前设置重拍，选「重新选择」返回调整。
+
+<p align="center">
+  <img src="docs/camera.png" width="38%" alt="拍摄前选择相机、相纸和合影角色">
+  <img src="docs/print.png" width="38%" alt="出片后可以重新选择、再拍一张或保存照片">
+</p>
 
 ## 试试角色盲盒
 
@@ -40,7 +51,7 @@
 
 Kacha is an offline instant camera for your browser. Combine 15 camera profiles, 48 film frames and 9 aspect ratios. Choose an illustrated companion or try the mystery box for a 10% chance of a group photo.
 
-Download the ZIP, extract it and open **index.html** in a modern desktop browser. Pick a photo, press the red shutter and let the print develop. Press again for a different exposure or save a JPEG. Photos stay on your device. No build step, cloud AI service or API key is required.
+[Download the ZIP](https://github.com/12fireworks/Kacha/archive/refs/heads/main.zip), extract it and open **index.html** in a modern desktop browser. Pick a photo, press the red shutter and let the print develop. Press again for a different exposure or save a JPEG. Photos stay on your device. No build step, cloud AI service or API key is required.
 
 ## License
 
