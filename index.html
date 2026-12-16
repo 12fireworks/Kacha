@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kacha</title>
+<link rel="stylesheet" href="style.css">
+<div id="body"><header><img src="kacha.webp" alt="Kacha">
+<button id="sound" aria-label="音效" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="wave" d="M16 9q3 3 0 6m3-9q6 6 0 12"/><path class="mute" d="m16 10 5 5m0-5-5 5"/></svg></button>
+<button id="help" aria-label="使用说明">?</button></header>
+<main>
+<div id="studio">
+<section id="stage"><div id="machine"></div></section>
+<section id="choices">
+<div class="row">
+<nav aria-label="选择相机"></nav>
+</div>
+<div class="row">
+<div class="controls"><button class="dial" id="seriesKey" aria-haspopup="dialog" aria-label="相纸系列"></button><select hidden id="series" aria-label="相纸系列"><option>全部相纸</option></select><button class="dial" id="ratioKey" aria-haspopup="dialog" aria-label="照片比例"></button><select hidden id="ratio" aria-label="照片比例"><option value="1">1:1</option><option value="1.347826">23:31</option><option value=".741935">31:23</option><option value="1.333333">3:4</option><option value=".75">4:3</option><option value="1.5">2:3</option><option value=".666667">3:2</option><option value="1.777778">9:16</option><option value=".5625">16:9</option></select>
+<button id="prev" aria-label="上一组相纸">‹</button>
+<button id="next" aria-label="下一组相纸">›</button></div>
+<div id="stocks" aria-label="选择相纸"></div>
+</div>
+<div class="row">
+<div id="partners" aria-label="选择合影角色"></div></div>
+</section></div>
+<div id="actions">
+<button id="shutter" disabled aria-label="拍照" title="请先选择照片"></button>
+<div class="vents" aria-hidden="true"></div>
+<input hidden type="file" id="file" accept="image/*">
+<button id="upload" class="primary"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m4 18 5-5 3 3 5-6 4 5"/></svg><span>选择照片</span></button>
+<button hidden id="again">重新选择</button>
+<button hidden id="save" class="primary">保存照片</button>
+</div>
+<small id="tip" role="status"></small>
+</main></div>
+<dialog><h2>怎么拍？</h2>照片仅在本机处理。三排都能左右滑动，长按查看大图。选择相机确定色调，选择相纸系列可快速筛选。相纸自带默认比例，也可以单独改。选择盲盒可随机抽取角色，也可以指定一位 AI 搭子，拍照时会随机摆姿势，和你一起出现在画面里。角色为非官方原创拟人形象。<br><br>从相册选一张照片，照片将按相纸比例居中裁切。每次按下快门，漏光、眩光和曝光都会随机变化。按左侧红色相机键拍照，右侧可更换照片。出片后按红钮可用当前设置再拍一张，点「重新选择」可返回调整。<button class="primary" id="ok">知道了</button></dialog>
+<dialog id="zoom"><div></div><h3></h3><button class="primary">关闭</button></dialog>
+<dialog id="picker" aria-labelledby="pickerTitle"><header><h2 id="pickerTitle"></h2><button aria-label="关闭">×</button></header><div></div></dialog>
+<script src="sounds.js"></script>
+<script src="poses.js"></script>
+<script src="app.js"></script>
+</html>

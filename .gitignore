@@ -1,0 +1,10 @@
+/发布包/
+/发布素材/
+/素材与设计稿/
+/小红书版/
+/样片与测试/
+*.zip
+.env*
+.DS_Store
+Thumbs.db
+node_modules/
