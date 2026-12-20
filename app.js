@@ -45,8 +45,9 @@ let chosen=-1,previousPartner=-1,version=0
 const loaded=new Map()
 async function getSheet(id){
   if(!loaded.has(id)){
+    const src=await loadPose(id)
     const sheet=new Image()
-    sheet.src=poseSources[id]
+    sheet.src=src
     loaded.set(id,sheet)
     if(loaded.size>4)loaded.delete(loaded.keys().next().value)
   }
@@ -399,6 +400,19 @@ function preview(button,id,r,divisor=5){
   const sw=1080/scale,sh=h/scale
   c.drawImage(sheet,edges[col]*sheet.naturalWidth+(width-sw)/2,row*height+(height-sh)/2,sw,sh,0,0,1080,h)
 }
+// Only fetch previews when a strip brings them into view.
+function loadVisible(strip,load){
+  const buttons=Array.from(strip.children)
+  if(!window.IntersectionObserver)return buttons.forEach(load)
+  const observer=new IntersectionObserver(entries=>{
+    for(const {target,isIntersecting} of entries){
+      if(!isIntersecting)continue
+      observer.unobserve(target)
+      load(target,buttons.indexOf(target))
+    }
+  },{root:strip,rootMargin:'0px -4px'})
+  buttons.forEach(button=>observer.observe(button))
+}
 const scenery=Array.from({length:4},(_,i)=>{
   const sheet=new Image()
   sheet.onload=()=>{
@@ -408,7 +422,6 @@ const scenery=Array.from({length:4},(_,i)=>{
       preview($('#stocks').children[id],id,Number(r))
     }
   }
-  sheet.src='assets/scenery'+i+'.webp'
   return sheet
 })
 stocks.forEach(([name,r],i)=>{
@@ -419,6 +432,10 @@ stocks.forEach(([name,r],i)=>{
   b.setAttribute('aria-pressed',i===stock)
   preview(b,i,Number(ratio.options[r].value))
   $('#stocks').append(b)
+})
+loadVisible($('#stocks'),(button,id)=>{
+  const i=Math.floor(sceneId(id)/12)
+  if(!scenery[i].src)scenery[i].src='assets/scenery'+i+'.webp'
 })
 options('#stocks',i=>{
   preview($("#stocks").children[stock],stock,Number(ratio.options[stocks[stock][1]].value))
@@ -441,16 +458,20 @@ const partners=$('#partners')
       icon.style.backgroundPosition=((i-2)%2*100)+'% '+Math.floor((i-2)/2)*100+'%'
       icon.style.backgroundSize='200% 200%'
     }else{
-      icon.style.backgroundImage='url(assets/partners.webp)'
       icon.style.backgroundSize='400% 200%'
       icon.style.backgroundPosition=((i-6)%4*100/3)+'% '+Math.floor((i-6)/4)*100+'%'
-      if(name==='豆包')icon.style.background='url(assets/doubao.png) center top / 158% auto no-repeat'
     }
   }
   b.title=name
   b.setAttribute('aria-pressed',i===0)
   b.append(icon,name)
   partners.append(b)
+})
+loadVisible(partners,(button,i)=>{
+  if(i<6)return
+  const icon=button.firstElementChild
+  if(button.title==='豆包')icon.style.background='url(assets/doubao.png) center top / 158% auto no-repeat'
+  else icon.style.backgroundImage='url(assets/partners.webp)'
 })
 options('#partners',i=>{
   partner=i
@@ -671,15 +692,25 @@ async function prepare(){
       preparedPose=options[Math.floor(Math.random()*options.length)]
     }
     const sheet=chosen===family?6+family+preparedPose:chosen<4&&preparedPose<6?preparedPose:6+chosen
+    const tip=$('#tip')
+    const notice=setTimeout(()=>{
+      if(job===version){
+        tip.textContent='正在准备合影…'
+        tip.hidden=false
+      }
+    },450)
     try{
       image=await getSheet(sheet)
+      if(job===version)tip.hidden=true
     }catch{
       if(job!==version)return
       mode('ready','')
-      $('#tip').hidden=false
-      $('#tip').textContent='角色加载失败，换个角色试试'
+      tip.hidden=false
+      tip.textContent='角色加载失败，请重新选择搭子'
       loaded.delete(sheet)
       return
+    }finally{
+      clearTimeout(notice)
     }
     if(job!==version){image.close?.();return}
   }
